@@ -3,7 +3,7 @@
  "schema": 1,
  "app_version": "0.0.0",
  "app": "FeedLab PRO",
- "created_utc": "2026-12-12T13:52:46Z",
+ "created_utc": "2026-12-12T19:45:16Z",
  "designer": {
   "name": "Ivan",
   "callsign": "IZ0JNY",
@@ -86,8 +86,9 @@
    "ring_wall": 2.0,
    "length": 68.14192652937801,
    "wall": 2.0,
-   "flange_diam": 49.10766150462963,
-   "flange_thickness": 14.8
+   "flange_diam": 38.5,
+   "flange_thickness": 6.0,
+   "base_square": 38.5
   },
   "length_mm": 68.14192652937801,
   "aperture_diam_mm": 21.97552739969136,
